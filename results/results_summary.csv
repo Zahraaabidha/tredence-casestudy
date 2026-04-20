@@ -1,0 +1,4 @@
+lambda,test_accuracy,sparsity,fc1_sparsity,fc2_sparsity,fc3_sparsity
+0.05,87.74,15.21,16.12,14.87,0.62
+0.1,88.10,15.87,16.90,15.41,0.94
+0.3,87.73,19.96,20.14,20.53,0.94
