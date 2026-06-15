@@ -1,10 +1,6 @@
 # Self-Pruning Neural Network
-### Tredence AI Engineer Intern Case Study
 
-**Author:** Aabidha | SRM Institute of Science and Technology, Chennai
-**GitHub:** [github.com/Zahraaabidha](https://github.com/Zahraaabidha)
 
----
 
 ## What This Is
 
@@ -114,6 +110,3 @@ Dividing by gate count keeps the loss in (0,1) regardless of network size. Lambd
 
 ---
 
-## About the Author
-
-Third-year CS student at SRM Institute of Science and Technology, Chennai. Research background in AI pipeline design — co-authored an IEEE conference paper on ELYSIUM, a multi-model pipeline for AI-driven drug candidate discovery using knowledge graph-augmented molecular reasoning. This case study extends that interest into model efficiency and compression.
